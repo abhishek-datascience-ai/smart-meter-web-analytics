@@ -1,0 +1,82 @@
+[
+    {
+        "meter_id": "DEMO_METER_007",
+        "record_count": 2855,
+        "total_consumption_kwh": 3980.055,
+        "avg_consumption_kwh": 1.3941,
+        "peak_consumption_kwh": 2.99,
+        "avg_voltage": 229.8577,
+        "avg_current": 24.2626,
+        "region": "East"
+    },
+    {
+        "meter_id": "DEMO_METER_008",
+        "record_count": 2855,
+        "total_consumption_kwh": 2771.14,
+        "avg_consumption_kwh": 0.9706,
+        "peak_consumption_kwh": 2.25,
+        "avg_voltage": 229.8036,
+        "avg_current": 16.8966,
+        "region": "East"
+    },
+    {
+        "meter_id": "DEMO_METER_004",
+        "record_count": 2855,
+        "total_consumption_kwh": 1957.773,
+        "avg_consumption_kwh": 0.6857,
+        "peak_consumption_kwh": 2.418,
+        "avg_voltage": 229.7407,
+        "avg_current": 11.9393,
+        "region": "West"
+    },
+    {
+        "meter_id": "DEMO_METER_005",
+        "record_count": 2855,
+        "total_consumption_kwh": 1880.75,
+        "avg_consumption_kwh": 0.6588,
+        "peak_consumption_kwh": 1.767,
+        "avg_voltage": 229.8499,
+        "avg_current": 11.4613,
+        "region": "South"
+    },
+    {
+        "meter_id": "DEMO_METER_006",
+        "record_count": 2855,
+        "total_consumption_kwh": 1516.705,
+        "avg_consumption_kwh": 0.5312,
+        "peak_consumption_kwh": 1.366,
+        "avg_voltage": 229.8484,
+        "avg_current": 9.2438,
+        "region": "South"
+    },
+    {
+        "meter_id": "DEMO_METER_002",
+        "record_count": 2855,
+        "total_consumption_kwh": 1053.786,
+        "avg_consumption_kwh": 0.3691,
+        "peak_consumption_kwh": 1.689,
+        "avg_voltage": 229.9568,
+        "avg_current": 6.4264,
+        "region": "North"
+    },
+    {
+        "meter_id": "DEMO_METER_001",
+        "record_count": 2855,
+        "total_consumption_kwh": 945.968,
+        "avg_consumption_kwh": 0.3313,
+        "peak_consumption_kwh": 1.309,
+        "avg_voltage": 229.7901,
+        "avg_current": 5.7723,
+        "region": "North"
+    },
+    {
+        "meter_id": "DEMO_METER_003",
+        "record_count": 2855,
+        "total_consumption_kwh": 576.224,
+        "avg_consumption_kwh": 0.2018,
+        "peak_consumption_kwh": 0.553,
+        "avg_voltage": 229.8308,
+        "avg_current": 3.516,
+        "region": "West"
+    }
+]

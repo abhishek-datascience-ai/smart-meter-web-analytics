@@ -1,0 +1,149 @@
+{
+    "schema_validation": {
+        "present_columns": [
+            "meter_id",
+            "reading_timestamp",
+            "consumption_kwh",
+            "voltage",
+            "current",
+            "region"
+        ],
+        "missing_required_columns": [],
+        "present_optional_columns": [
+            "voltage",
+            "current"
+        ],
+        "is_schema_valid": true
+    },
+    "basic_summary": {
+        "row_count": 22844,
+        "column_count": 6,
+        "distinct_meters": 10,
+        "date_range_start": "2026-02-13 00:00:00",
+        "date_range_end": "2026-03-14 17:30:00"
+    },
+    "data_types": {
+        "meter_id": "str",
+        "reading_timestamp": "datetime64[us]",
+        "consumption_kwh": "float64",
+        "voltage": "float64",
+        "current": "float64",
+        "region": "str"
+    },
+    "null_summary": {
+        "meter_id": {
+            "null_count": 0,
+            "null_percentage": 0.0
+        },
+        "reading_timestamp": {
+            "null_count": 0,
+            "null_percentage": 0.0
+        },
+        "consumption_kwh": {
+            "null_count": 0,
+            "null_percentage": 0.0
+        },
+        "voltage": {
+            "null_count": 0,
+            "null_percentage": 0.0
+        },
+        "current": {
+            "null_count": 0,
+            "null_percentage": 0.0
+        },
+        "region": {
+            "null_count": 0,
+            "null_percentage": 0.0
+        }
+    },
+    "duplicate_summary": {
+        "full_row_duplicates": 0,
+        "meter_timestamp_duplicates": 0
+    },
+    "consumption_summary": {
+        "min_consumption_kwh": 0.069,
+        "max_consumption_kwh": 2.99,
+        "mean_consumption_kwh": 0.6429240063036246,
+        "median_consumption_kwh": 0.4855,
+        "negative_consumption_count": 0,
+        "zero_consumption_count": 0
+    },
+    "interval_gap_summary": {
+        "expected_interval_minutes": 15.0,
+        "records_with_gap_gt_expected": 0
+    },
+    "meter_level_summary": {
+        "top_meters_by_record_count": [
+            {
+                "meter_id": "DEMO_METER_001",
+                "record_count": 2855,
+                "first_timestamp": "2026-02-13",
+                "last_timestamp": "2026-03-14 17:30:00",
+                "avg_consumption_kwh": 0.3313
+            },
+            {
+                "meter_id": "DEMO_METER_002",
+                "record_count": 2855,
+                "first_timestamp": "2026-02-13",
+                "last_timestamp": "2026-03-14 17:30:00",
+                "avg_consumption_kwh": 0.3691
+            },
+            {
+                "meter_id": "DEMO_METER_003",
+                "record_count": 2855,
+                "first_timestamp": "2026-02-13",
+                "last_timestamp": "2026-03-14 17:30:00",
+                "avg_consumption_kwh": 0.2018
+            },
+            {
+                "meter_id": "DEMO_METER_004",
+                "record_count": 2855,
+                "first_timestamp": "2026-02-13",
+                "last_timestamp": "2026-03-14 17:30:00",
+                "avg_consumption_kwh": 0.6857
+            },
+            {
+                "meter_id": "DEMO_METER_005",
+                "record_count": 2855,
+                "first_timestamp": "2026-02-13",
+                "last_timestamp": "2026-03-14 17:30:00",
+                "avg_consumption_kwh": 0.6588
+            },
+            {
+                "meter_id": "DEMO_METER_006",
+                "record_count": 2855,
+                "first_timestamp": "2026-02-13",
+                "last_timestamp": "2026-03-14 17:30:00",
+                "avg_consumption_kwh": 0.5312
+            },
+            {
+                "meter_id": "DEMO_METER_007",
+                "record_count": 2855,
+                "first_timestamp": "2026-02-13",
+                "last_timestamp": "2026-03-14 17:30:00",
+                "avg_consumption_kwh": 1.3941
+            },
+            {
+                "meter_id": "DEMO_METER_008",
+                "record_count": 2855,
+                "first_timestamp": "2026-02-13",
+                "last_timestamp": "2026-03-14 17:30:00",
+                "avg_consumption_kwh": 0.9706
+            },
+            {
+                "meter_id": "MTR001",
+                "record_count": 2,
+                "first_timestamp": "2026-03-01",
+                "last_timestamp": "2026-03-01 00:15:00",
+                "avg_consumption_kwh": 1.2775
+            },
+            {
+                "meter_id": "MTR002",
+                "record_count": 2,
+                "first_timestamp": "2026-03-01",
+                "last_timestamp": "2026-03-01 00:15:00",
+                "avg_consumption_kwh": 1.0
+            }
+        ]
+    }
+}

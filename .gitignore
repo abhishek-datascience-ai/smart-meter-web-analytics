@@ -1,0 +1,40 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Notebook cache
+.ipynb_checkpoints/
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# OS/system files
+.DS_Store
+Thumbs.db
+
+# Test/cache artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Raw source data only
+data/raw/
+
+# Ignore anomaly model folder only if unused
+models/anomaly/
+
+models/forecasting/*.joblib

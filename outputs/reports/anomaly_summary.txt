@@ -1,0 +1,19 @@
+SMART METER ANOMALY DETECTION SUMMARY
+========================================
+
+Rows analyzed: 22040
+Meter count: 8
+Region count: 4
+Anomaly count: 495
+Anomaly rate (%): 2.2459
+Hybrid score threshold: 0.428054
+Model contamination: 0.015
+Date range start: 2026-02-14 00:00:00
+Date range end: 2026-03-14 16:30:00
+Average anomaly score: 0.212372
+Max anomaly score: 0.972451
+
+Key observations:
+- Top anomaly meter: DEMO_METER_007 (186 anomalies)
+- Top anomaly region: East (204 anomalies)
+- Severity counts: {'Low': 445, 'Medium': 40, 'High': 10}

@@ -1,0 +1,290 @@
+[
+    {
+        "is_weekend": 0,
+        "hour": 0,
+        "avg_consumption_kwh": 0.4151,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 1,
+        "avg_consumption_kwh": 0.427,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 2,
+        "avg_consumption_kwh": 0.4402,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 3,
+        "avg_consumption_kwh": 0.4633,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 4,
+        "avg_consumption_kwh": 0.5112,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 5,
+        "avg_consumption_kwh": 0.5897,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 6,
+        "avg_consumption_kwh": 0.6809,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 7,
+        "avg_consumption_kwh": 0.7573,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 8,
+        "avg_consumption_kwh": 0.8039,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 9,
+        "avg_consumption_kwh": 0.82,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 10,
+        "avg_consumption_kwh": 0.8345,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 11,
+        "avg_consumption_kwh": 0.8542,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 12,
+        "avg_consumption_kwh": 0.8736,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 13,
+        "avg_consumption_kwh": 0.8769,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 14,
+        "avg_consumption_kwh": 0.8551,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 15,
+        "avg_consumption_kwh": 0.8106,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 16,
+        "avg_consumption_kwh": 0.7687,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 17,
+        "avg_consumption_kwh": 0.7346,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 18,
+        "avg_consumption_kwh": 0.7163,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 19,
+        "avg_consumption_kwh": 0.694,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 20,
+        "avg_consumption_kwh": 0.6647,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 21,
+        "avg_consumption_kwh": 0.61,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 22,
+        "avg_consumption_kwh": 0.5565,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 0,
+        "hour": 23,
+        "avg_consumption_kwh": 0.508,
+        "day_type": "Weekday"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 0,
+        "avg_consumption_kwh": 0.3487,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 1,
+        "avg_consumption_kwh": 0.363,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 2,
+        "avg_consumption_kwh": 0.3752,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 3,
+        "avg_consumption_kwh": 0.3979,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 4,
+        "avg_consumption_kwh": 0.4383,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 5,
+        "avg_consumption_kwh": 0.5003,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 6,
+        "avg_consumption_kwh": 0.5704,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 7,
+        "avg_consumption_kwh": 0.6182,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 8,
+        "avg_consumption_kwh": 0.6298,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 9,
+        "avg_consumption_kwh": 0.6262,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 10,
+        "avg_consumption_kwh": 0.6214,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 11,
+        "avg_consumption_kwh": 0.6343,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 12,
+        "avg_consumption_kwh": 0.6468,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 13,
+        "avg_consumption_kwh": 0.652,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 14,
+        "avg_consumption_kwh": 0.6382,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 15,
+        "avg_consumption_kwh": 0.6272,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 16,
+        "avg_consumption_kwh": 0.6219,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 17,
+        "avg_consumption_kwh": 0.6282,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 18,
+        "avg_consumption_kwh": 0.6306,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 19,
+        "avg_consumption_kwh": 0.6434,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 20,
+        "avg_consumption_kwh": 0.6276,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 21,
+        "avg_consumption_kwh": 0.5854,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 22,
+        "avg_consumption_kwh": 0.5352,
+        "day_type": "Weekend"
+    },
+    {
+        "is_weekend": 1,
+        "hour": 23,
+        "avg_consumption_kwh": 0.4713,
+        "day_type": "Weekend"
+    }
+]

@@ -1,0 +1,34 @@
+[
+    {
+        "region": "East",
+        "meter_count": 2,
+        "record_count": 5710,
+        "total_consumption_kwh": 6751.195,
+        "avg_consumption_kwh": 1.1823,
+        "peak_consumption_kwh": 2.99
+    },
+    {
+        "region": "South",
+        "meter_count": 2,
+        "record_count": 5710,
+        "total_consumption_kwh": 3397.455,
+        "avg_consumption_kwh": 0.595,
+        "peak_consumption_kwh": 1.767
+    },
+    {
+        "region": "West",
+        "meter_count": 2,
+        "record_count": 5710,
+        "total_consumption_kwh": 2533.997,
+        "avg_consumption_kwh": 0.4438,
+        "peak_consumption_kwh": 2.418
+    },
+    {
+        "region": "North",
+        "meter_count": 2,
+        "record_count": 5710,
+        "total_consumption_kwh": 1999.754,
+        "avg_consumption_kwh": 0.3502,
+        "peak_consumption_kwh": 1.689
+    }
+]

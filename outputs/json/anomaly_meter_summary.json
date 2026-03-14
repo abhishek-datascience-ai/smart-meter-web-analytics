@@ -1,0 +1,82 @@
+[
+    {
+        "meter_id": "DEMO_METER_007",
+        "region": "East",
+        "record_count": 2755,
+        "anomaly_count": 186,
+        "avg_anomaly_score": 0.2533,
+        "max_anomaly_score": 0.9725,
+        "avg_consumption_kwh": 1.3964,
+        "anomaly_rate_pct": 6.7514
+    },
+    {
+        "meter_id": "DEMO_METER_004",
+        "region": "West",
+        "record_count": 2755,
+        "anomaly_count": 113,
+        "avg_anomaly_score": 0.2672,
+        "max_anomaly_score": 0.8618,
+        "avg_consumption_kwh": 0.6825,
+        "anomaly_rate_pct": 4.1016
+    },
+    {
+        "meter_id": "DEMO_METER_005",
+        "region": "South",
+        "record_count": 2755,
+        "anomaly_count": 78,
+        "avg_anomaly_score": 0.2558,
+        "max_anomaly_score": 0.5692,
+        "avg_consumption_kwh": 0.6558,
+        "anomaly_rate_pct": 2.8312
+    },
+    {
+        "meter_id": "DEMO_METER_006",
+        "region": "South",
+        "record_count": 2755,
+        "anomaly_count": 37,
+        "avg_anomaly_score": 0.226,
+        "max_anomaly_score": 0.7646,
+        "avg_consumption_kwh": 0.5286,
+        "anomaly_rate_pct": 1.343
+    },
+    {
+        "meter_id": "DEMO_METER_002",
+        "region": "North",
+        "record_count": 2755,
+        "anomaly_count": 32,
+        "avg_anomaly_score": 0.1722,
+        "max_anomaly_score": 0.9379,
+        "avg_consumption_kwh": 0.3697,
+        "anomaly_rate_pct": 1.1615
+    },
+    {
+        "meter_id": "DEMO_METER_001",
+        "region": "North",
+        "record_count": 2755,
+        "anomaly_count": 27,
+        "avg_anomaly_score": 0.1687,
+        "max_anomaly_score": 0.848,
+        "avg_consumption_kwh": 0.3314,
+        "anomaly_rate_pct": 0.98
+    },
+    {
+        "meter_id": "DEMO_METER_008",
+        "region": "East",
+        "record_count": 2755,
+        "anomaly_count": 18,
+        "avg_anomaly_score": 0.1684,
+        "max_anomaly_score": 0.9468,
+        "avg_consumption_kwh": 0.9708,
+        "anomaly_rate_pct": 0.6534
+    },
+    {
+        "meter_id": "DEMO_METER_003",
+        "region": "West",
+        "record_count": 2755,
+        "anomaly_count": 4,
+        "avg_anomaly_score": 0.1872,
+        "max_anomaly_score": 0.6992,
+        "avg_consumption_kwh": 0.2023,
+        "anomaly_rate_pct": 0.1452
+    }
+]

@@ -1,0 +1,58 @@
+[
+    {
+        "date": "2026-03-08",
+        "actual_mean": 0.402938,
+        "model_prediction_mean": 0.381698,
+        "baseline_prediction_mean": 0.452406,
+        "model_mae": 0.030305,
+        "baseline_mae": 0.148219
+    },
+    {
+        "date": "2026-03-09",
+        "actual_mean": 0.682513,
+        "model_prediction_mean": 0.681639,
+        "baseline_prediction_mean": 0.681953,
+        "model_mae": 0.030393,
+        "baseline_mae": 0.07681
+    },
+    {
+        "date": "2026-03-10",
+        "actual_mean": 0.67946,
+        "model_prediction_mean": 0.67843,
+        "baseline_prediction_mean": 0.679893,
+        "model_mae": 0.02773,
+        "baseline_mae": 0.075512
+    },
+    {
+        "date": "2026-03-11",
+        "actual_mean": 0.669754,
+        "model_prediction_mean": 0.66999,
+        "baseline_prediction_mean": 0.670288,
+        "model_mae": 0.026186,
+        "baseline_mae": 0.074133
+    },
+    {
+        "date": "2026-03-12",
+        "actual_mean": 0.664802,
+        "model_prediction_mean": 0.663166,
+        "baseline_prediction_mean": 0.664392,
+        "model_mae": 0.02636,
+        "baseline_mae": 0.076306
+    },
+    {
+        "date": "2026-03-13",
+        "actual_mean": 0.682546,
+        "model_prediction_mean": 0.676958,
+        "baseline_prediction_mean": 0.684177,
+        "model_mae": 0.029724,
+        "baseline_mae": 0.081012
+    },
+    {
+        "date": "2026-03-14",
+        "actual_mean": 0.590806,
+        "model_prediction_mean": 0.586814,
+        "baseline_prediction_mean": 0.573112,
+        "model_mae": 0.025463,
+        "baseline_mae": 0.058007
+    }
+]

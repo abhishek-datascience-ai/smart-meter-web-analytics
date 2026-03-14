@@ -1,0 +1,21 @@
+SMART METER EDA SUMMARY
+========================================
+
+Row count: 22840
+Meter count: 8
+Region count: 4
+Date range start: 2026-02-13 00:00:00
+Date range end: 2026-03-14 17:30:00
+
+Consumption min kWh: 0.0690
+Consumption max kWh: 2.9900
+Consumption mean kWh: 0.6428
+Consumption median kWh: 0.4850
+Consumption std kWh: 0.4541
+
+Key observations:
+- Highest total consumption meter: DEMO_METER_007 (3980.055 kWh)
+- Highest consumption region: East (6751.195 kWh)
+- Peak average load hour: 13.0 (0.8094 kWh)
+- Lowest average load hour: 0.0 (0.3952 kWh)
+- Highest average consumption day: Monday (0.72 kWh)

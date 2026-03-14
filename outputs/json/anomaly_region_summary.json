@@ -1,0 +1,38 @@
+[
+    {
+        "region": "East",
+        "meter_count": 2,
+        "record_count": 5510,
+        "anomaly_count": 204,
+        "avg_anomaly_score": 0.2109,
+        "max_anomaly_score": 0.9725,
+        "anomaly_rate_pct": 3.7024
+    },
+    {
+        "region": "West",
+        "meter_count": 2,
+        "record_count": 5510,
+        "anomaly_count": 117,
+        "avg_anomaly_score": 0.2272,
+        "max_anomaly_score": 0.8618,
+        "anomaly_rate_pct": 2.1234
+    },
+    {
+        "region": "South",
+        "meter_count": 2,
+        "record_count": 5510,
+        "anomaly_count": 115,
+        "avg_anomaly_score": 0.2409,
+        "max_anomaly_score": 0.7646,
+        "anomaly_rate_pct": 2.0871
+    },
+    {
+        "region": "North",
+        "meter_count": 2,
+        "record_count": 5510,
+        "anomaly_count": 59,
+        "avg_anomaly_score": 0.1705,
+        "max_anomaly_score": 0.9379,
+        "anomaly_rate_pct": 1.0708
+    }
+]

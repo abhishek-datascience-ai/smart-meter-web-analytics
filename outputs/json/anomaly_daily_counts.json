@@ -1,0 +1,176 @@
+[
+    {
+        "date": "2026-02-14",
+        "anomaly_count": 9,
+        "avg_anomaly_score": 0.4675,
+        "max_anomaly_score": 0.5325
+    },
+    {
+        "date": "2026-02-15",
+        "anomaly_count": 8,
+        "avg_anomaly_score": 0.5108,
+        "max_anomaly_score": 0.8036
+    },
+    {
+        "date": "2026-02-16",
+        "anomaly_count": 79,
+        "avg_anomaly_score": 0.4612,
+        "max_anomaly_score": 0.848
+    },
+    {
+        "date": "2026-02-17",
+        "anomaly_count": 25,
+        "avg_anomaly_score": 0.4466,
+        "max_anomaly_score": 0.8884
+    },
+    {
+        "date": "2026-02-18",
+        "anomaly_count": 11,
+        "avg_anomaly_score": 0.4911,
+        "max_anomaly_score": 0.8618
+    },
+    {
+        "date": "2026-02-19",
+        "anomaly_count": 3,
+        "avg_anomaly_score": 0.4455,
+        "max_anomaly_score": 0.4879
+    },
+    {
+        "date": "2026-02-20",
+        "anomaly_count": 2,
+        "avg_anomaly_score": 0.4183,
+        "max_anomaly_score": 0.4408
+    },
+    {
+        "date": "2026-02-21",
+        "anomaly_count": 18,
+        "avg_anomaly_score": 0.4277,
+        "max_anomaly_score": 0.5597
+    },
+    {
+        "date": "2026-02-22",
+        "anomaly_count": 11,
+        "avg_anomaly_score": 0.4853,
+        "max_anomaly_score": 0.9096
+    },
+    {
+        "date": "2026-02-23",
+        "anomaly_count": 19,
+        "avg_anomaly_score": 0.4859,
+        "max_anomaly_score": 0.9725
+    },
+    {
+        "date": "2026-02-24",
+        "anomaly_count": 4,
+        "avg_anomaly_score": 0.4618,
+        "max_anomaly_score": 0.4985
+    },
+    {
+        "date": "2026-02-25",
+        "anomaly_count": 10,
+        "avg_anomaly_score": 0.4404,
+        "max_anomaly_score": 0.507
+    },
+    {
+        "date": "2026-02-26",
+        "anomaly_count": 7,
+        "avg_anomaly_score": 0.5303,
+        "max_anomaly_score": 0.9132
+    },
+    {
+        "date": "2026-02-27",
+        "anomaly_count": 13,
+        "avg_anomaly_score": 0.47,
+        "max_anomaly_score": 0.7775
+    },
+    {
+        "date": "2026-02-28",
+        "anomaly_count": 8,
+        "avg_anomaly_score": 0.5267,
+        "max_anomaly_score": 0.9379
+    },
+    {
+        "date": "2026-03-01",
+        "anomaly_count": 29,
+        "avg_anomaly_score": 0.4423,
+        "max_anomaly_score": 0.9606
+    },
+    {
+        "date": "2026-03-02",
+        "anomaly_count": 99,
+        "avg_anomaly_score": 0.4504,
+        "max_anomaly_score": 0.5828
+    },
+    {
+        "date": "2026-03-03",
+        "anomaly_count": 50,
+        "avg_anomaly_score": 0.4208,
+        "max_anomaly_score": 0.8147
+    },
+    {
+        "date": "2026-03-04",
+        "anomaly_count": 10,
+        "avg_anomaly_score": 0.4804,
+        "max_anomaly_score": 0.7295
+    },
+    {
+        "date": "2026-03-05",
+        "anomaly_count": 7,
+        "avg_anomaly_score": 0.4813,
+        "max_anomaly_score": 0.9545
+    },
+    {
+        "date": "2026-03-06",
+        "anomaly_count": 1,
+        "avg_anomaly_score": 0.4391,
+        "max_anomaly_score": 0.4391
+    },
+    {
+        "date": "2026-03-07",
+        "anomaly_count": 17,
+        "avg_anomaly_score": 0.4538,
+        "max_anomaly_score": 0.5614
+    },
+    {
+        "date": "2026-03-08",
+        "anomaly_count": 7,
+        "avg_anomaly_score": 0.4998,
+        "max_anomaly_score": 0.8445
+    },
+    {
+        "date": "2026-03-09",
+        "anomaly_count": 19,
+        "avg_anomaly_score": 0.467,
+        "max_anomaly_score": 0.7646
+    },
+    {
+        "date": "2026-03-10",
+        "anomaly_count": 5,
+        "avg_anomaly_score": 0.5052,
+        "max_anomaly_score": 0.7983
+    },
+    {
+        "date": "2026-03-11",
+        "anomaly_count": 4,
+        "avg_anomaly_score": 0.5639,
+        "max_anomaly_score": 0.6992
+    },
+    {
+        "date": "2026-03-12",
+        "anomaly_count": 3,
+        "avg_anomaly_score": 0.4537,
+        "max_anomaly_score": 0.4988
+    },
+    {
+        "date": "2026-03-13",
+        "anomaly_count": 11,
+        "avg_anomaly_score": 0.4873,
+        "max_anomaly_score": 0.8283
+    },
+    {
+        "date": "2026-03-14",
+        "anomaly_count": 6,
+        "avg_anomaly_score": 0.4671,
+        "max_anomaly_score": 0.488
+    }
+]

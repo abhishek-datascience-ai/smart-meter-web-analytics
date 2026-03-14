@@ -1,0 +1,37 @@
+[
+    {
+        "day_of_week": 0,
+        "avg_consumption_kwh": 0.72,
+        "day_name": "Monday"
+    },
+    {
+        "day_of_week": 1,
+        "avg_consumption_kwh": 0.7046,
+        "day_name": "Tuesday"
+    },
+    {
+        "day_of_week": 2,
+        "avg_consumption_kwh": 0.6725,
+        "day_name": "Wednesday"
+    },
+    {
+        "day_of_week": 3,
+        "avg_consumption_kwh": 0.6474,
+        "day_name": "Thursday"
+    },
+    {
+        "day_of_week": 4,
+        "avg_consumption_kwh": 0.651,
+        "day_name": "Friday"
+    },
+    {
+        "day_of_week": 5,
+        "avg_consumption_kwh": 0.5486,
+        "day_name": "Saturday"
+    },
+    {
+        "day_of_week": 6,
+        "avg_consumption_kwh": 0.5711,
+        "day_name": "Sunday"
+    }
+]

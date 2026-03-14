@@ -1,0 +1,44 @@
+SMART METER FORECASTING SUMMARY
+========================================
+
+Forecast horizon: 1 hour ahead (target_next_4)
+Train rows: 17632
+Test rows: 4408
+Train meter count: 8
+Test meter count: 8
+Train date range start: 2026-02-14 00:00:00
+Train date range end: 2026-03-08 22:45:00
+Test date range start: 2026-03-08 23:00:00
+Test date range end: 2026-03-14 16:30:00
+Time split cutoff: 2026-03-08 23:00:00
+
+Model metrics:
+- MAE: 0.027777
+- RMSE: 0.045148
+- MAPE (%): 4.50475
+- R2: 0.99018
+
+Baseline metrics:
+- MAE: 0.074994
+- RMSE: 0.100721
+- MAPE (%): 16.932916
+- R2: 0.951126
+
+MAE improvement vs baseline (%): 62.961
+RMSE improvement vs baseline (%): 55.1752
+
+Meter highlights:
+- Best meter by model MAE: DEMO_METER_003 (0.011434)
+- Worst meter by model MAE: DEMO_METER_007 (0.054479)
+
+Top feature importance:
+- consumption_kwh: 0.576904
+- current: 0.372997
+- deviation_from_rolling_mean_16: 0.017955
+- interval_index: 0.005191
+- rolling_mean_96: 0.004283
+- rolling_mean_4: 0.003118
+- rolling_std_16: 0.002763
+- rolling_std_96: 0.002503
+- lag_1: 0.002428
+- rolling_mean_16: 0.001903

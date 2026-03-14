@@ -1,0 +1,60 @@
+SMART METER VALIDATION SUMMARY
+========================================
+
+Project: smart-meter-web-analytics
+Validation status: passed
+Pytest success: True
+Pytest return code: 0
+
+Dataset overview:
+- EDA row count: 22840
+- EDA meter count: 8
+- EDA region count: 4
+
+Anomaly overview:
+- Anomaly count: 495
+- Anomaly rate (%): 2.2459
+- Top anomaly meter: DEMO_METER_007
+- Top anomaly region: East
+
+Forecast overview:
+- Forecast horizon: 1 hour ahead (target_next_4)
+- Model MAE: 0.027777
+- Model RMSE: 0.045148
+- Model R2: 0.99018
+- Baseline MAE: 0.074994
+- Baseline RMSE: 0.100721
+- Baseline R2: 0.951126
+- MAE improvement (%): 62.961
+- RMSE improvement (%): 55.1752
+
+Pytest stdout tail:
+he
+rootdir: C:\Users\ASUS\portfolio_projects\smart-meter-web-analytics
+plugins: anyio-4.12.1
+collecting ... collected 22 items
+
+tests/test_anomaly_quality.py::test_anomaly_summary_exists_and_has_core_fields PASSED [  4%]
+tests/test_anomaly_quality.py::test_anomaly_count_is_reasonable PASSED   [  9%]
+tests/test_anomaly_quality.py::test_anomaly_severity_distribution_exists PASSED [ 13%]
+tests/test_anomaly_quality.py::test_anomalies_only_matches_summary_count PASSED [ 18%]
+tests/test_api.py::test_root_endpoint PASSED                             [ 22%]
+tests/test_api.py::test_health_endpoint PASSED                           [ 27%]
+tests/test_api.py::test_project_status_endpoint PASSED                   [ 31%]
+tests/test_api.py::test_anomaly_summary_endpoint PASSED                  [ 36%]
+tests/test_api.py::test_forecast_summary_endpoint PASSED                 [ 40%]
+tests/test_api.py::test_visualization_daily_profile_endpoint PASSED      [ 45%]
+tests/test_api.py::test_dashboard_overview_endpoint PASSED               [ 50%]
+tests/test_api.py::test_dashboard_meters_endpoint PASSED                 [ 54%]
+tests/test_api.py::test_dashboard_meter_detail_endpoint PASSED           [ 59%]
+tests/test_forecast_quality.py::test_forecast_metrics_exist PASSED       [ 63%]
+tests/test_forecast_quality.py::test_model_beats_baseline PASSED         [ 68%]
+tests/test_forecast_quality.py::test_forecast_quality_is_reasonable PASSED [ 72%]
+tests/test_forecast_quality.py::test_train_test_split_is_non_empty PASSED [ 77%]
+tests/test_pipeline_outputs.py::test_required_output_files_exist PASSED  [ 81%]
+tests/test_pipeline_outputs.py::test_clean_dataset_schema PASSED         [ 86%]
+tests/test_pipeline_outputs.py::test_feature_dataset_schema PASSED       [ 90%]
+tests/test_pipeline_outputs.py::test_anomaly_scored_dataset_schema PASSED [ 95%]
+tests/test_pipeline_outputs.py::test_forecast_predictions_schema PASSED  [100%]
+
+============================= 22 passed in 0.78s ==============================

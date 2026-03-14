@@ -1,0 +1,37 @@
+{
+    "rows_analyzed": 22040,
+    "meter_count": 8,
+    "region_count": 4,
+    "anomaly_count": 495,
+    "anomaly_rate_pct": 2.2459,
+    "score_threshold": 0.428054,
+    "model_contamination": 0.015,
+    "date_range_start": "2026-02-14 00:00:00",
+    "date_range_end": "2026-03-14 16:30:00",
+    "avg_anomaly_score": 0.212372,
+    "max_anomaly_score": 0.972451,
+    "top_anomaly_meter": {
+        "meter_id": "DEMO_METER_007",
+        "region": "East",
+        "record_count": 2755,
+        "anomaly_count": 186,
+        "avg_anomaly_score": 0.2533,
+        "max_anomaly_score": 0.9725,
+        "avg_consumption_kwh": 1.3964,
+        "anomaly_rate_pct": 6.7514
+    },
+    "top_anomaly_region": {
+        "region": "East",
+        "meter_count": 2,
+        "record_count": 5510,
+        "anomaly_count": 204,
+        "avg_anomaly_score": 0.2109,
+        "max_anomaly_score": 0.9725,
+        "anomaly_rate_pct": 3.7024
+    },
+    "severity_counts": {
+        "Low": 445,
+        "Medium": 40,
+        "High": 10
+    }
+}

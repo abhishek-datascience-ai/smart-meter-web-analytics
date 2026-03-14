@@ -1,0 +1,122 @@
+[
+    {
+        "hour": 0,
+        "avg_consumption_kwh": 0.3952,
+        "median_consumption_kwh": 0.1955
+    },
+    {
+        "hour": 1,
+        "avg_consumption_kwh": 0.4078,
+        "median_consumption_kwh": 0.199
+    },
+    {
+        "hour": 2,
+        "avg_consumption_kwh": 0.4207,
+        "median_consumption_kwh": 0.206
+    },
+    {
+        "hour": 3,
+        "avg_consumption_kwh": 0.4437,
+        "median_consumption_kwh": 0.2245
+    },
+    {
+        "hour": 4,
+        "avg_consumption_kwh": 0.4893,
+        "median_consumption_kwh": 0.283
+    },
+    {
+        "hour": 5,
+        "avg_consumption_kwh": 0.5629,
+        "median_consumption_kwh": 0.3805
+    },
+    {
+        "hour": 6,
+        "avg_consumption_kwh": 0.6478,
+        "median_consumption_kwh": 0.4995
+    },
+    {
+        "hour": 7,
+        "avg_consumption_kwh": 0.7155,
+        "median_consumption_kwh": 0.6255
+    },
+    {
+        "hour": 8,
+        "avg_consumption_kwh": 0.7517,
+        "median_consumption_kwh": 0.7505
+    },
+    {
+        "hour": 9,
+        "avg_consumption_kwh": 0.7618,
+        "median_consumption_kwh": 0.836
+    },
+    {
+        "hour": 10,
+        "avg_consumption_kwh": 0.7706,
+        "median_consumption_kwh": 0.8735
+    },
+    {
+        "hour": 11,
+        "avg_consumption_kwh": 0.7882,
+        "median_consumption_kwh": 0.883
+    },
+    {
+        "hour": 12,
+        "avg_consumption_kwh": 0.8056,
+        "median_consumption_kwh": 0.903
+    },
+    {
+        "hour": 13,
+        "avg_consumption_kwh": 0.8094,
+        "median_consumption_kwh": 0.8995
+    },
+    {
+        "hour": 14,
+        "avg_consumption_kwh": 0.79,
+        "median_consumption_kwh": 0.866
+    },
+    {
+        "hour": 15,
+        "avg_consumption_kwh": 0.7556,
+        "median_consumption_kwh": 0.8315
+    },
+    {
+        "hour": 16,
+        "avg_consumption_kwh": 0.7247,
+        "median_consumption_kwh": 0.734
+    },
+    {
+        "hour": 17,
+        "avg_consumption_kwh": 0.7033,
+        "median_consumption_kwh": 0.622
+    },
+    {
+        "hour": 18,
+        "avg_consumption_kwh": 0.6927,
+        "median_consumption_kwh": 0.6175
+    },
+    {
+        "hour": 19,
+        "avg_consumption_kwh": 0.68,
+        "median_consumption_kwh": 0.5875
+    },
+    {
+        "hour": 20,
+        "avg_consumption_kwh": 0.6544,
+        "median_consumption_kwh": 0.5425
+    },
+    {
+        "hour": 21,
+        "avg_consumption_kwh": 0.6032,
+        "median_consumption_kwh": 0.4915
+    },
+    {
+        "hour": 22,
+        "avg_consumption_kwh": 0.5506,
+        "median_consumption_kwh": 0.3775
+    },
+    {
+        "hour": 23,
+        "avg_consumption_kwh": 0.4979,
+        "median_consumption_kwh": 0.301
+    }
+]

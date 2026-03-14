@@ -1,0 +1,12 @@
+{
+    "row_count": 22840,
+    "meter_count": 8,
+    "region_count": 4,
+    "date_range_start": "2026-02-13 00:00:00",
+    "date_range_end": "2026-03-14 17:30:00",
+    "consumption_min_kwh": 0.069,
+    "consumption_max_kwh": 2.99,
+    "consumption_mean_kwh": 0.6428371716287216,
+    "consumption_median_kwh": 0.485,
+    "consumption_std_kwh": 0.45411040986513673
+}

@@ -1,0 +1,96 @@
+{
+    "forecast_horizon": "1 hour ahead (target_next_4)",
+    "rows_train": 17632,
+    "rows_test": 4408,
+    "meter_count_train": 8,
+    "meter_count_test": 8,
+    "train_date_range_start": "2026-02-14 00:00:00",
+    "train_date_range_end": "2026-03-08 22:45:00",
+    "test_date_range_start": "2026-03-08 23:00:00",
+    "test_date_range_end": "2026-03-14 16:30:00",
+    "time_split_cutoff": "2026-03-08 23:00:00",
+    "model_metrics": {
+        "mae": 0.027777,
+        "rmse": 0.045148,
+        "mape_pct": 4.50475,
+        "r2": 0.99018
+    },
+    "baseline_metrics": {
+        "mae": 0.074994,
+        "rmse": 0.100721,
+        "mape_pct": 16.932916,
+        "r2": 0.951126
+    },
+    "mae_improvement_pct_vs_baseline": 62.961,
+    "rmse_improvement_pct_vs_baseline": 55.1752,
+    "best_meter_by_model_mae": {
+        "meter_id": "DEMO_METER_003",
+        "region": "West",
+        "record_count": 551,
+        "model_mae": 0.011434,
+        "model_rmse": 0.025083,
+        "model_mape_pct": 5.467568,
+        "model_r2": 0.93092,
+        "baseline_mae": 0.038633,
+        "baseline_rmse": 0.052281,
+        "baseline_mape_pct": 22.809622,
+        "baseline_r2": 0.699885,
+        "mae_improvement_pct": 70.4035
+    },
+    "worst_meter_by_model_mae": {
+        "meter_id": "DEMO_METER_007",
+        "region": "East",
+        "record_count": 551,
+        "model_mae": 0.054479,
+        "model_rmse": 0.076383,
+        "model_mape_pct": 4.152216,
+        "model_r2": 0.140735,
+        "baseline_mae": 0.074795,
+        "baseline_rmse": 0.102314,
+        "baseline_mape_pct": 5.657981,
+        "baseline_r2": -0.541697,
+        "mae_improvement_pct": 27.1622
+    },
+    "top_feature_importance": [
+        {
+            "feature": "consumption_kwh",
+            "importance": 0.576904
+        },
+        {
+            "feature": "current",
+            "importance": 0.372997
+        },
+        {
+            "feature": "deviation_from_rolling_mean_16",
+            "importance": 0.017955
+        },
+        {
+            "feature": "interval_index",
+            "importance": 0.005191
+        },
+        {
+            "feature": "rolling_mean_96",
+            "importance": 0.004283
+        },
+        {
+            "feature": "rolling_mean_4",
+            "importance": 0.003118
+        },
+        {
+            "feature": "rolling_std_16",
+            "importance": 0.002763
+        },
+        {
+            "feature": "rolling_std_96",
+            "importance": 0.002503
+        },
+        {
+            "feature": "lag_1",
+            "importance": 0.002428
+        },
+        {
+            "feature": "rolling_mean_16",
+            "importance": 0.001903
+        }
+    ]
+}

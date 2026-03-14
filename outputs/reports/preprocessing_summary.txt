@@ -1,0 +1,23 @@
+SMART METER PREPROCESSING SUMMARY
+========================================
+
+Original row count: 22844
+Final row count: 22840
+Original meter count: 10
+Final meter count: 8
+
+Invalid required rows removed: 0
+Duplicate rows removed: 0
+Negative rows removed: 0
+
+Removed meter count due to low history: 2
+Expected interval minutes: 15.0
+Inserted gap rows: 0
+Filled consumption count: 0
+
+Final date range start: 2026-02-13 00:00:00
+Final date range end: 2026-03-14 17:30:00
+
+Removed meters due to low history:
+- MTR001: 2 records
+- MTR002: 2 records

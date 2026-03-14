@@ -1,0 +1,23 @@
+SMART METER DATA PROFILE SUMMARY
+========================================
+
+Schema valid: True
+Missing required columns: []
+
+Total rows: 22844
+Total columns: 6
+Distinct meters: 10
+Date range start: 2026-02-13 00:00:00
+Date range end: 2026-03-14 17:30:00
+
+Full row duplicates: 0
+Meter-timestamp duplicates: 0
+
+Min consumption_kwh: 0.069
+Max consumption_kwh: 2.99
+Mean consumption_kwh: 0.6429240063036246
+Negative consumption count: 0
+Zero consumption count: 0
+
+Expected interval (minutes): 15.0
+Records with gap > expected interval: 0
