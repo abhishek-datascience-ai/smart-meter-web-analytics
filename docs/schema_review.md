@@ -1,36 +1,43 @@
-# Schema Review — Smart Meter Web Analytics
+# Source Schema Review
 
 ## Purpose
 
-This document captures the observed raw data schema and its suitability for downstream analytics.
+This document records the PostgreSQL source schema and the validated characteristics of the extracted smart-meter data.
 
-## Required Fields
+## Source Table
 
-- `meter_id`
-- `reading_timestamp`
-- `consumption_kwh`
+`meter_readings`
 
-## Optional Fields
+## Source Fields
 
-- `voltage`
-- `current`
-- `power_factor`
+| Field | Requirement | Description |
+| --- | --- | --- |
+| `meter_id` | Required | Unique meter identifier |
+| `timestamp` | Required | Source reading timestamp |
+| `consumption_kwh` | Required | Interval electricity consumption |
+| `voltage` | Optional | Measured voltage |
+| `current` | Optional | Measured current |
+| `region` | Optional | Geographic grouping |
 
-## Review Checklist
+The extraction query aliases `timestamp` to `reading_timestamp` for downstream processing.
 
-- [ ] Required columns exist
-- [ ] Timestamp is parseable as datetime
-- [ ] Consumption column is numeric
-- [ ] Duplicate meter-timestamp pairs reviewed
-- [ ] Missing values reviewed
-- [ ] Interval frequency inferred
-- [ ] Gaps and irregular intervals reviewed
-- [ ] Negative consumption values reviewed
+## Validated Data Characteristics
 
-## Expected Use in Later Milestones
+The committed profiling report records:
 
-- Milestone 4: preprocessing and data cleaning
-- Milestone 5: exploratory analysis
-- Milestone 6: feature engineering
-- Milestone 7: anomaly detection
-- Milestone 8: forecasting
+- 22,844 extracted rows
+- 10 source meters
+- no missing required columns
+- no duplicate meter-timestamp pairs
+- no negative consumption values
+- a 15-minute inferred interval
+
+Preprocessing removes meters with insufficient history before analytics and modeling.
+
+## Downstream Uses
+
+- Data cleaning and interval validation
+- Exploratory analysis
+- Feature engineering
+- Anomaly detection
+- Short-term load forecasting

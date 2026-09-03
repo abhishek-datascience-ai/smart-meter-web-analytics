@@ -34,6 +34,18 @@ def run_pytest() -> dict:
     }
 
 
+def extract_pytest_summary(stdout: str) -> str:
+    for line in reversed(stdout.splitlines()):
+        normalized = line.strip().strip("=").strip()
+        if any(
+            outcome in normalized
+            for outcome in (" passed", " failed", " error", " skipped")
+        ):
+            return normalized.split(" in ", maxsplit=1)[0]
+
+    return "Pytest summary unavailable"
+
+
 def build_validation_summary(pytest_result: dict) -> dict:
     eda = load_json("outputs/reports/eda_summary.json")
     anomaly = load_json("outputs/reports/anomaly_summary.json")
@@ -44,6 +56,7 @@ def build_validation_summary(pytest_result: dict) -> dict:
         "validation_status": "passed" if pytest_result["success"] else "failed",
         "pytest_success": pytest_result["success"],
         "pytest_return_code": pytest_result["return_code"],
+        "pytest_summary": extract_pytest_summary(pytest_result["stdout"]),
         "dataset_overview": {
             "eda_row_count": eda.get("row_count"),
             "eda_meter_count": eda.get("meter_count"),
@@ -66,8 +79,6 @@ def build_validation_summary(pytest_result: dict) -> dict:
             "mae_improvement_pct": forecast.get("mae_improvement_pct_vs_baseline"),
             "rmse_improvement_pct": forecast.get("rmse_improvement_pct_vs_baseline"),
         },
-        "pytest_stdout_tail": pytest_result["stdout"][-2000:],
-        "pytest_stderr_tail": pytest_result["stderr"][-2000:],
     }
 
 
@@ -85,6 +96,7 @@ def save_outputs(summary: dict) -> None:
         f"Validation status: {summary['validation_status']}",
         f"Pytest success: {summary['pytest_success']}",
         f"Pytest return code: {summary['pytest_return_code']}",
+        f"Pytest summary: {summary['pytest_summary']}",
         "",
         "Dataset overview:",
         f"- EDA row count: {summary['dataset_overview']['eda_row_count']}",
@@ -107,9 +119,6 @@ def save_outputs(summary: dict) -> None:
         f"- Baseline R2: {summary['forecast_overview']['baseline_r2']}",
         f"- MAE improvement (%): {summary['forecast_overview']['mae_improvement_pct']}",
         f"- RMSE improvement (%): {summary['forecast_overview']['rmse_improvement_pct']}",
-        "",
-        "Pytest stdout tail:",
-        summary["pytest_stdout_tail"],
     ]
 
     with open(OUTPUT_TEXT, "w", encoding="utf-8") as file:

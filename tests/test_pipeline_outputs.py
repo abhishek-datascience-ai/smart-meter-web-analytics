@@ -20,7 +20,6 @@ def test_required_output_files_exist():
         "outputs/reports/eda_summary.json",
         "outputs/reports/anomaly_summary.json",
         "outputs/reports/forecast_summary.json",
-        "models/forecasting/load_forecast_model.joblib",
     ]
 
     missing = [path for path in required_files if not resolve(path).exists()]

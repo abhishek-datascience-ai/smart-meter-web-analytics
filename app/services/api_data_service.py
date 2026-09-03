@@ -32,7 +32,7 @@ def load_csv_file(relative_path: str) -> pd.DataFrame:
 
 
 def get_project_status() -> dict:
-    checks = {
+    required_checks = {
         "processed_clean_data": resolve_path("data/processed/meter_interval_data_clean.csv").exists(),
         "feature_dataset": resolve_path("data/processed/meter_interval_features.csv").exists(),
         "anomaly_scored_dataset": resolve_path("data/processed/meter_interval_anomaly_scored.csv").exists(),
@@ -40,18 +40,23 @@ def get_project_status() -> dict:
         "eda_summary": resolve_path("outputs/reports/eda_summary.json").exists(),
         "anomaly_summary": resolve_path("outputs/reports/anomaly_summary.json").exists(),
         "forecast_summary": resolve_path("outputs/reports/forecast_summary.json").exists(),
-        "saved_forecast_model": resolve_path("models/forecasting/load_forecast_model.joblib").exists(),
+    }
+    generated_artifacts = {
+        "saved_forecast_model": resolve_path(
+            "models/forecasting/load_forecast_model.joblib"
+        ).exists(),
     }
 
-    completed_assets = sum(checks.values())
-    total_assets = len(checks)
+    completed_assets = sum(required_checks.values())
+    total_assets = len(required_checks)
 
     return {
         "project": "smart-meter-web-analytics",
         "status": "ready" if completed_assets == total_assets else "partial",
         "completed_assets": completed_assets,
         "total_assets": total_assets,
-        "checks": checks,
+        "checks": required_checks,
+        "generated_artifacts": generated_artifacts,
     }
 
 

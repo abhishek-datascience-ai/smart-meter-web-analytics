@@ -1,5 +1,6 @@
 # Virtual environment
 venv/
+.venv/
 
 # Python cache
 __pycache__/
@@ -34,7 +35,8 @@ dist/
 # Raw source data only
 data/raw/
 
-# Ignore anomaly model folder only if unused
+# Generated anomaly model artifacts
 models/anomaly/
 
+# Generated forecasting model artifacts
 models/forecasting/*.joblib

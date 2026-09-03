@@ -1,695 +1,173 @@
 # Smart Meter Web Analytics
 
-A production-oriented analytics backend for electricity smart meter interval data, built to support anomaly detection, short-term load forecasting, and web-based visualization delivery for React-compatible frontends.
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-API-009688)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-336791)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
----
+A modular analytics prototype for smart-meter interval data, providing anomaly detection, short-term load forecasting, and FastAPI endpoints for dashboard integration.
 
-## Overview
+## Key Features
 
-This project demonstrates how smart meter interval data stored in PostgreSQL can be transformed into a full analytics workflow and exposed through a FastAPI backend for web applications.
+- PostgreSQL extraction with configurable date ranges
+- Data profiling, cleaning, and interval validation
+- Time-series feature engineering
+- Hybrid anomaly detection using statistical rules and Isolation Forest
+- One-hour-ahead load forecasting using Random Forest
+- Precomputed JSON and CSV outputs for responsive API delivery
+- Automated quality and API tests
 
-The solution includes:
+## Dataset
 
-- PostgreSQL data extraction
-- time-series preprocessing and validation
-- exploratory data analysis
-- hybrid anomaly detection
-- short-term load forecasting
-- FastAPI endpoints for analytics delivery
-- dashboard-ready JSON outputs for React integration
-- automated testing and validation
+The committed dataset is synthetic and contains 15-minute readings for residential, commercial, and industrial usage patterns. Synthetic anomalies are included for evaluation and dashboard demonstrations.
 
-This repository is designed as a backend analytics system, not as a notebook-only demo.
+The source PostgreSQL schema uses the `meter_readings` table. Its `timestamp` column is exposed as `reading_timestamp` after extraction.
 
----
+| Dataset metric | Value |
+| --- | ---: |
+| Cleaned rows | 22,840 |
+| Meters | 8 |
+| Regions | 4 |
+| Reading interval | 15 minutes |
 
-## Business Objective
+## Results
 
-The goal is to build a prototype analytics platform that can:
+### Anomaly detection
 
-- analyze interval electricity consumption data
-- identify abnormal consumption behavior
-- forecast short-term electricity load
-- summarize usage by meter and region
-- provide web-consumable outputs for dashboard visualization
+| Metric | Value |
+| --- | ---: |
+| Rows analyzed | 22,040 |
+| Anomalies detected | 495 |
+| Anomaly rate | 2.2459% |
+| High-severity anomalies | 10 |
 
-This makes the project useful for smart energy analytics demonstrations, internal operations dashboards, or client-facing analytics prototypes.
+### One-hour-ahead forecasting
 
----
+| Metric | Model | Baseline |
+| --- | ---: | ---: |
+| MAE | 0.027777 | 0.074994 |
+| RMSE | 0.045148 | 0.100721 |
+| MAPE | 4.50475% | 16.932916% |
+| R² | 0.99018 | 0.951126 |
 
-## Core Capabilities
-
-### 1. Data Extraction
-- connect to PostgreSQL
-- extract rolling historical smart meter data
-- standardize source fields for downstream analytics
-
-### 2. Data Profiling
-- schema validation
-- null checks
-- duplicate checks
-- interval consistency review
-- meter coverage review
-
-### 3. Preprocessing
-- timestamp parsing and ordering
-- invalid row removal
-- duplicate removal
-- low-history meter filtering
-- continuous interval validation
-
-### 4. Exploratory Data Analysis
-- consumption distribution analysis
-- average daily load behavior
-- weekday vs weekend comparison
-- meter-level summaries
-- region-level summaries
-
-### 5. Feature Engineering
-- lag features
-- rolling statistics
-- cyclical time features
-- anomaly-oriented deviation features
-- forecast target generation
-
-### 6. Anomaly Detection
-- hybrid anomaly detection
-- rule-based anomaly flags
-- Isolation Forest scoring
-- anomaly severity classification
-- anomaly summaries by meter and region
-
-### 7. Forecasting
-- one-hour-ahead load forecasting
-- time-based train/test split
-- baseline comparison
-- Random Forest forecasting model
-- meter-level forecast evaluation
-
-### 8. Web/API Delivery
-- FastAPI backend
-- health and summary endpoints
-- anomaly endpoints
-- forecast endpoints
-- visualization endpoints
-- dashboard-friendly combined endpoints
-
-### 9. Testing and Validation
-- file and schema validation
-- anomaly quality checks
-- forecast quality checks
-- API route tests
-- validation summary generation
-
----
-
-## Project Architecture
-
-The project follows a layered structure:
-
-1. **Source Layer**  
-   PostgreSQL table: `meter_readings`
-
-2. **Extraction Layer**  
-   Database connection and rolling historical export
-
-3. **Validation and Profiling Layer**  
-   Raw schema review and time-series quality checks
-
-4. **Preprocessing Layer**  
-   Data cleaning and eligible meter filtering
-
-5. **Analytics Layer**  
-   EDA, feature engineering, anomaly detection, forecasting
-
-6. **API Layer**  
-   FastAPI endpoints serving precomputed analytics outputs
-
-7. **Frontend Integration Layer**  
-   Dashboard-oriented JSON responses for React consumption
-
----
+The model reduced MAE by 62.961% and RMSE by 55.1752% compared with the baseline on the recorded test window.
 
 ## Technology Stack
 
-### Backend and API
-- Python
-- FastAPI
-- Uvicorn
+| Technology | Purpose |
+| --- | --- |
+| Python 3.12 | Application language |
+| Pandas and NumPy | Data preparation and feature engineering |
+| scikit-learn | Anomaly detection and forecasting |
+| Matplotlib | Analytics visualizations |
+| FastAPI and Uvicorn | REST API |
+| PostgreSQL | Source database |
+| SQLAlchemy and Psycopg2 | Database access |
+| Pytest and HTTPX | Automated testing |
 
-### Data and Analytics
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-
-### Database
-- PostgreSQL
-- SQLAlchemy
-- Psycopg2
-
-### Testing
-- Pytest
-- FastAPI TestClient
-
----
-
-## Source Data
-
-The PostgreSQL source table used in this project is:
-
-```sql
-meter_readings
-```
-
-### Main source fields
-- `meter_id`
-- `timestamp`
-- `consumption_kwh`
-- `voltage`
-- `current`
-- `region`
-
-During extraction, the source column `timestamp` is mapped to:
-
-```text
-reading_timestamp
-```
-
-to standardize downstream analytics processing.
-
----
-
-## Synthetic Historical Data Note
-
-The original database sample was too small to support meaningful anomaly detection and forecasting.  
-To create a realistic analytics prototype, synthetic historical smart meter data was generated and inserted into `meter_readings`.
-
-The synthetic data was designed to simulate:
-
-- 15-minute interval readings
-- multi-week history
-- residential, commercial, and industrial usage patterns
-- weekday vs weekend behavior
-- realistic signal variation
-- injected anomalous behavior for detection testing
-
-This makes the repository suitable for portfolio demonstration and frontend/API testing.
-
----
-
-## Final Project Structure
+## Project Structure
 
 ```text
 smart-meter-web-analytics/
-│
 ├── app/
-│   ├── __init__.py
-│   ├── main.py
-│   │
-│   ├── analytics/
-│   │   ├── __init__.py
-│   │   ├── anomaly_detection.py
-│   │   ├── data_profiling.py
-│   │   ├── eda.py
-│   │   ├── feature_engineering.py
-│   │   ├── forecasting.py
-│   │   └── preprocessing.py
-│   │
-│   ├── api/
-│   │   ├── __init__.py
-│   │   └── routes/
-│   │       ├── __init__.py
-│   │       ├── anomaly.py
-│   │       ├── dashboard.py
-│   │       ├── forecast.py
-│   │       ├── health.py
-│   │       ├── summary.py
-│   │       └── visualizations.py
-│   │
-│   ├── core/
-│   │   ├── __init__.py
-│   │   └── config.py
-│   │
-│   ├── db/
-│   │   ├── __init__.py
-│   │   ├── connection.py
-│   │   └── queries.py
-│   │
-│   └── services/
-│       ├── __init__.py
-│       ├── api_data_service.py
-│       └── dashboard_service.py
-│
+│   ├── analytics/          # Profiling, preprocessing, EDA, anomaly, forecast
+│   ├── api/routes/         # FastAPI endpoints
+│   ├── core/               # Environment-based configuration
+│   ├── db/                 # PostgreSQL connection and queries
+│   ├── services/           # API data assembly
+│   └── main.py             # FastAPI application
 ├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── sample/
-│
-├── docs/
-│   ├── architecture.md
-│   └── frontend_integration.md
-│
-├── models/
-│   └── forecasting/
-│       └── load_forecast_model.joblib
-│
-├── outputs/
-│   ├── charts/
-│   ├── json/
-│   └── reports/
-│
-├── scripts/
-│   ├── build_feature_dataset.py
-│   ├── export_sample_data.py
-│   ├── preprocess_meter_data.py
-│   ├── profile_meter_data.py
-│   ├── run_anomaly_detection.py
-│   ├── run_api.py
-│   ├── run_eda.py
-│   ├── run_forecasting.py
-│   ├── run_validation_suite.py
-│   └── seed_historical_data.py
-│
-├── sql/
-├── tests/
+│   ├── processed/          # Committed analytics outputs
+│   └── sample/             # Synthetic source data
+├── docs/                   # Schema and frontend integration guidance
+├── models/forecasting/     # Locally generated model location
+├── outputs/                # Charts, JSON payloads, and reports
+├── scripts/                # Executable data and analytics workflows
+├── sql/                    # Extraction and validation SQL
+├── tests/                  # API and analytics quality tests
 ├── .env.example
-├── .gitignore
-├── README.md
-└── requirements.txt
+├── requirements.txt
+└── requirements-dev.txt
 ```
 
----
+## Setup
 
-## End-to-End Workflow
-
-### Step 1 — Seed historical data
-Generate 8 weeks of realistic smart meter history:
+Clone the repository:
 
 ```bash
-python -m scripts.seed_historical_data --weeks 8 --meters 8
-```
-
-### Step 2 — Export rolling smart meter data
-Extract the latest rolling dataset from PostgreSQL:
-
-```bash
-python -m scripts.export_sample_data --last-n-days 30
-```
-
-### Step 3 — Profile extracted data
-Validate schema and data quality:
-
-```bash
-python -m scripts.profile_meter_data
-```
-
-### Step 4 — Preprocess the dataset
-Clean the exported data and retain modeling-ready meters:
-
-```bash
-python -m scripts.preprocess_meter_data
-```
-
-### Step 5 — Run EDA
-Generate analytical summaries and visualization outputs:
-
-```bash
-python -m scripts.run_eda
-```
-
-### Step 6 — Build feature dataset
-Create lag, rolling, cyclical, and target features:
-
-```bash
-python -m scripts.build_feature_dataset
-```
-
-### Step 7 — Run anomaly detection
-Generate anomaly scores, flags, and summaries:
-
-```bash
-python -m scripts.run_anomaly_detection
-```
-
-### Step 8 — Run forecasting
-Train and evaluate the one-hour-ahead forecasting model:
-
-```bash
-python -m scripts.run_forecasting
-```
-
-### Step 9 — Run validation
-Execute project tests and build a validation summary:
-
-```bash
-python -m pytest tests -v
-python -m scripts.run_validation_suite
-```
-
-### Step 10 — Start the FastAPI backend
-Launch the analytics API locally:
-
-```bash
-python -m scripts.run_api
-```
-
----
-
-## Local Setup
-
-### 1. Clone the repository
-
-```bash
-git clone <your-github-repo-url>
+git clone https://github.com/abhishek-datascience-ai/smart-meter-web-analytics.git
 cd smart-meter-web-analytics
 ```
 
-### 2. Create and activate a virtual environment
+Create and activate a virtual environment on Windows PowerShell:
 
-#### Windows
-```bash
-python -m venv venv
-venv\Scripts\activate
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
 ```
 
-### 3. Install dependencies
+Install runtime dependencies:
 
-```bash
-pip install -r requirements.txt
+```powershell
+python -m pip install -r requirements.txt
 ```
 
-### 4. Configure environment variables
+For local testing, install the development dependencies instead:
 
-Create a local `.env` file using `.env.example`.
-
-Example:
-
-```env
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=smart_meter_db
-DB_USER=your_username
-DB_PASSWORD=your_password
-
-SOURCE_TABLE=meter_readings
-OUTPUT_RAW_FILE=data/raw/meter_interval_data_30d.csv
-EXPORT_LAST_N_DAYS=30
+```powershell
+python -m pip install -r requirements-dev.txt
 ```
 
----
+Create the local environment file:
 
-## API Usage
-
-After starting the API:
-
-```bash
-python -m scripts.run_api
+```powershell
+Copy-Item .env.example .env
 ```
 
-Open these URLs:
+Update `DB_USER` and `DB_PASSWORD` in `.env` for your PostgreSQL installation.
 
-### Root
-```text
-http://127.0.0.1:8000/
-```
+## Analytics Workflow
 
-### Health Check
-```text
-http://127.0.0.1:8000/health
-```
+Run the commands from the repository root:
 
-### Swagger UI
-```text
-http://127.0.0.1:8000/docs
-```
-
----
-
-## Main API Endpoints
-
-### Health
-- `GET /health`
-
-### Summary
-- `GET /api/summary/project-status`
-
-### Anomalies
-- `GET /api/anomalies/summary`
-- `GET /api/anomalies/flags`
-- `GET /api/anomalies/meters`
-- `GET /api/anomalies/regions`
-- `GET /api/anomalies/daily-counts`
-
-### Forecast
-- `GET /api/forecast/summary`
-- `GET /api/forecast/meter-metrics`
-- `GET /api/forecast/predictions`
-- `GET /api/forecast/daily-summary`
-
-### Visualizations
-- `GET /api/visualizations/eda-summary`
-- `GET /api/visualizations/daily-profile`
-- `GET /api/visualizations/meter-summary`
-- `GET /api/visualizations/region-summary`
-- `GET /api/visualizations/weekday-weekend-profile`
-- `GET /api/visualizations/day-of-week-profile`
-
-### Dashboard
-- `GET /api/dashboard/overview`
-- `GET /api/dashboard/charts`
-- `GET /api/dashboard/meters`
-- `GET /api/dashboard/meter/{meter_id}`
-
----
-
-## Frontend Integration Strategy
-
-The backend serves **precomputed analytics outputs** rather than retraining models on request.  
-This design provides:
-
-- faster API responses
-- stable frontend payloads
-- easier debugging
-- cleaner React integration
-
-### Recommended React flow
-
-1. Load `/api/dashboard/overview`
-2. Load `/api/dashboard/charts`
-3. Load `/api/dashboard/meters`
-4. On meter click, load `/api/dashboard/meter/{meter_id}`
-
-This keeps the frontend simple and reduces orchestration complexity.
-
----
-
-## Key Generated Outputs
-
-### Processed datasets
-- `data/processed/meter_interval_data_clean.csv`
-- `data/processed/meter_interval_features.csv`
-- `data/processed/meter_interval_anomaly_scored.csv`
-- `data/processed/meter_interval_anomalies_only.csv`
-- `data/processed/forecast_test_predictions.csv`
-
-### Reports
-- `outputs/reports/data_profile_summary.txt`
-- `outputs/reports/preprocessing_summary.txt`
-- `outputs/reports/eda_summary.txt`
-- `outputs/reports/feature_engineering_summary.txt`
-- `outputs/reports/anomaly_summary.txt`
-- `outputs/reports/forecast_summary.txt`
-- `outputs/reports/validation_summary.txt`
-
-### JSON artifacts
-- EDA JSON payloads
-- anomaly JSON payloads
-- forecast JSON payloads
-- dashboard-oriented JSON responses via API
-
-### Saved model
-- `models/forecasting/load_forecast_model.joblib`
-
----
-
-## Exploratory Data Analysis Summary
-
-Final cleaned modeling dataset:
-
-- rows: `22,840`
-- meters: `8`
-- regions: `4`
-- date range: `2026-02-13 00:00:00` to `2026-03-14 17:30:00`
-
-Consumption statistics:
-
-- minimum: `0.0690 kWh`
-- maximum: `2.9900 kWh`
-- mean: `0.6428 kWh`
-- median: `0.4850 kWh`
-- standard deviation: `0.4541 kWh`
-
-Key findings:
-
-- highest total-consumption meter: `DEMO_METER_007`
-- highest-consumption region: `East`
-- peak average load hour: `13:00`
-- lowest average load hour: `00:00`
-
----
-
-## Anomaly Detection Summary
-
-The anomaly detection pipeline uses a hybrid strategy:
-
-- statistical rule-based signals
-- Isolation Forest unsupervised model
-- hybrid anomaly score and severity assignment
-
-### Final anomaly results
-- rows analyzed: `22,040`
-- anomalies detected: `495`
-- anomaly rate: `2.2459%`
-
-### Severity distribution
-- Low: `445`
-- Medium: `40`
-- High: `10`
-
-### Top anomaly concentration
-- top anomaly meter: `DEMO_METER_007`
-- top anomaly region: `East`
-
-This creates a realistic anomaly distribution suitable for analytics dashboards and monitoring demos.
-
----
-
-## Forecasting Summary
-
-The forecasting module performs **1-hour-ahead load forecasting** using `target_next_4`.
-
-### Train/test split
-- train rows: `17,632`
-- test rows: `4,408`
-- train meters: `8`
-- test meters: `8`
-
-### Model performance
-- MAE: `0.027777`
-- RMSE: `0.045148`
-- MAPE: `4.50475%`
-- R²: `0.99018`
-
-### Baseline performance
-- MAE: `0.074994`
-- RMSE: `0.100721`
-- MAPE: `16.932916%`
-- R²: `0.951126`
-
-### Improvement vs baseline
-- MAE improvement: `62.961%`
-- RMSE improvement: `55.1752%`
-
-### Meter-level highlights
-- best meter by MAE: `DEMO_METER_003`
-- worst meter by MAE: `DEMO_METER_007`
-
-This confirms the forecasting pipeline materially outperforms the baseline on the test window.
-
----
-
-## Testing and Validation
-
-The project includes:
-
-- output file existence tests
-- schema validation tests
-- anomaly quality checks
-- forecast quality checks
-- FastAPI endpoint tests
-- consolidated validation reporting
-
-Run:
-
-```bash
+```powershell
+python -m scripts.seed_historical_data --weeks 8 --meters 8
+python -m scripts.export_sample_data --last-n-days 30
+python -m scripts.profile_meter_data
+python -m scripts.preprocess_meter_data
+python -m scripts.run_eda
+python -m scripts.build_feature_dataset
+python -m scripts.run_anomaly_detection
+python -m scripts.run_forecasting
 python -m pytest tests -v
 python -m scripts.run_validation_suite
 ```
 
-A successful validation run confirms the project is not only implemented, but also regression-checkable and presentation-ready.
+The forecasting model is generated locally at `models/forecasting/load_forecast_model.joblib`. It is excluded from Git because it exceeds GitHub's standard file-size limit.
 
----
+## API
 
-## Why This Project Is Portfolio-Ready
+Start the API:
 
-This project demonstrates more than a standalone data science notebook. It shows:
+```powershell
+python -m scripts.run_api
+```
 
-- structured analytics engineering
-- modular Python project organization
-- practical time-series preprocessing
-- explainable anomaly detection
-- evaluated short-term forecasting
-- REST API delivery with FastAPI
-- frontend-ready analytics payloads
-- automated validation and testing
+Open [Swagger UI](http://127.0.0.1:8000/docs) to inspect and test the endpoints.
 
-This makes it suitable for showcasing skills in:
+| Area | Endpoints |
+| --- | --- |
+| Health | `GET /`, `GET /health` |
+| Status | `GET /api/summary/project-status` |
+| Anomalies | `/api/anomalies/summary`, `/flags`, `/meters`, `/regions`, `/daily-counts` |
+| Forecasting | `/api/forecast/summary`, `/meter-metrics`, `/predictions`, `/daily-summary` |
+| Visualizations | `/api/visualizations/eda-summary`, `/daily-profile`, `/meter-summary`, `/region-summary`, `/weekday-weekend-profile`, `/day-of-week-profile` |
+| Dashboard | `/api/dashboard/overview`, `/charts`, `/meters`, `/meter/{meter_id}` |
 
-- data science
-- machine learning engineering
-- analytics engineering
-- backend analytics APIs
-- smart energy analytics
+The API serves committed precomputed analytics outputs; it does not retrain models during requests.
 
----
+## Documentation
 
-## Future Improvements
-
-Potential next enhancements include:
-
-- multi-horizon forecasting
-- stronger forecasting baselines such as `lag_4` and `lag_96`
-- XGBoost or LightGBM forecasting comparison
-- online retraining workflows
-- Dockerization
-- authentication and access control
-- cloud deployment
-- live data ingestion pipeline
-- React dashboard implementation
-- chart APIs optimized specifically for Plotly or Recharts
-
----
-
-## Repository Notes
-
-### Keep in Git
-- source code
-- tests
-- documentation
-- representative generated reports
-- JSON artifacts
-- charts
-- saved model artifact
-
-### Do not commit
-- `.env`
-- `venv/`
-- `__pycache__/`
-- temporary machine-specific files
-
----
-
-## Author
-
-**Abhishek Chauhan**  
-Senior Machine Learning Engineer / Analytics Developer
-
-GitHub Portfolio:  
-`https://github.com/abhishek-datascience-ai`
-
----
-
-## License
-
-This project is intended for portfolio and demonstration purposes.
+- [Frontend integration guide](docs/frontend_integration.md)
+- [Source schema review](docs/schema_review.md)
